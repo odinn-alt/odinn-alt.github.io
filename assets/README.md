@@ -2,10 +2,11 @@
 
 | Path | Used by |
 |------|---------|
-| `portrait.jpg` | About section photo. If it fails to load, `demos.js` shows the "OM" monogram instead. |
+| `portrait.jpg` | About section photo. 400 by 400, shown square. |
 | `odinn-mcloughlin-thesis.pdf` | Thesis download, linked from About and Background. |
-| `creative/blog-*.jpg` | Blog cover images in the Creative gallery. |
-| `creative/design-*.jpg`, `graphic-*.jpg`, `tradeshow-*.jpg` | Design and event graphics in the Creative gallery. |
+| `creative/email-ldi-*.jpg` | Campaign email cards in the Design and media deck, rendered from the Loading Dock Insider HTML with Playwright. |
+| `creative/blog-*.jpg` | Blog cover images in the graphics deck. |
+| `creative/design-*.jpg`, `graphic-*.jpg`, `tradeshow-*.jpg` | Design and event graphics in the graphics deck. |
 | `creative/video-*.mp4` + matching `*-poster.jpg` | Video reel entries; the poster is the pre-play frame. |
 
 Keep portrait and gallery images under roughly 300 KB each. Videos are the
