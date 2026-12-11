@@ -12,6 +12,7 @@ the site that should not be public.
 | Path | What |
 |---|---|
 | `index.html` | page structure and all copy |
+| `LICENSE` | MIT for the site code only; the copy, photo and thesis are all rights reserved (README) |
 | `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
 | `styles.css` | all styling (IBM Plex Sans / Mono) |
 | `main.js` | mobile menu, current-section nav highlight |
