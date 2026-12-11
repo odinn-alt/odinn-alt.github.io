@@ -17,6 +17,11 @@ assets/         portrait, thesis PDF, gallery media (see assets/README.md)
 .nojekyll       tells GitHub Pages to serve files as-is
 ```
 
+## Documentation
+
+The project wiki is in [`docs/wiki/`](docs/wiki/README.md): overview, history, architecture,
+decisions, runbook and metrics.
+
 ## Run locally
 
 Open `index.html` directly in a browser, or serve it:
