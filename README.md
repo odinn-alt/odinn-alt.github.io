@@ -36,3 +36,8 @@ py -m http.server 8123
 
 GitHub Pages serves the `main` branch of `odinn-alt/odinn-alt.github.io`.
 Push to `main` and the site updates within a minute or two.
+
+## License
+
+The site's code is [MIT](LICENSE). The content is not: the written copy, the portrait photo, the
+thesis PDF and the other files in `assets/` are (c) 2026 Odinn W. McLoughlin, all rights reserved.
